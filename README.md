@@ -1,6 +1,8 @@
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Spotify Stats (React)
 
-## Christopher Obando's Spotify App
+> [!NOTE]
+> This project is archived and the hosted version is offline. I later rewrote it as [spotify-stats-nextjs](https://github.com/chrisjobando/spotify-stats-nextjs).
+
 Welcome to my Spotify App!
 
 
@@ -22,6 +24,12 @@ but I enjoyed working with the API so much that I decided to create an entire we
 ## Intended Future Features:
 #### `- Show more personalized user statistics based on their listening preferences`
 
+
+## Run it locally
+
+Run `yarn install`, then `yarn start`. Signing in also needs a separate login server at `http://localhost:8888`, which isn't in this repo. Setup hasn't been tested recently.
+
+The project was created with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Resources used:
 
